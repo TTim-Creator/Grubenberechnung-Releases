@@ -21,6 +21,7 @@
 
 Grubenberechnung ermittelt für jede Baugrube aus Breite und Tiefe den Breiten- und den Tiefenfaktor (B- und T-Faktor) und
 verwaltet Ihre Berechnungen übersichtlich nach Aufträgen. Ergebnisse geben Sie als PDF-Bericht, Excel-Datei oder CSV weiter.
+Zusätzlich ermittelt der Grubenfaktor-Rechner je Auftrag aus Länge und Breite den Grubenfaktor nach Vertragsgrundlage.
 Die Anwendung läuft unter Windows, macOS und Linux; Ihre Daten bleiben auf Ihrem Computer.
 
 ---
@@ -85,6 +86,16 @@ Der angezeigte Wert muss mit dem Eintrag in `SHA256SUMS` übereinstimmen.
 - Standardgrube und Faktor-Einheiten in den Einstellungen anpassbar
 - Rechenergebnisse identisch zu Version 1.x, geprüft mit über 20 000 Vergleichsfällen
 
+**Grubenfaktor-Rechner** (zweiter Reiter je Auftrag)
+- Länge und Breite von bis zu sechs Gruben eingeben; Fläche, Rohfaktor und Grubenfaktor erscheinen sofort
+- Vertragsgrundlage „TKNetz 9 - ab 2012“ (Normgrube 1,2 m², Schrittgröße 0,25 m², Faktorschritt 0,1) oder
+  „Manuelle Eingabe“ mit eigenen Werten
+- Zuordnung jeder Grube zu ihrer Faktorstufe, Gesamtzeile je Stufe und Summe aller Faktoren; Gruben oberhalb der
+  höchsten Stufe werden weitergerechnet und in einer eigenen Spalte ausgewiesen
+- Eingaben werden automatisch beim Auftrag gespeichert und sind in der Datensicherung enthalten;
+  **Zurücksetzen** setzt nach einer Rückfrage alle Maße auf 0
+- Der Grubenfaktor ist nicht Bestandteil des PDF-, Excel- und CSV-Exports
+
 **Organisieren**
 - Aufträge mit Name und Adresse anlegen, bearbeiten und löschen
 - Je Auftrag Anzahl der Gruben, Summe B und Summe T auf einen Blick
@@ -112,6 +123,12 @@ Der angezeigte Wert muss mit dem Eintrag in `SHA256SUMS` übereinstimmen.
   <img src="docs/bilder/hauptansicht.png" width="860" alt="Hauptansicht von Grubenberechnung: links die Auftragsliste, rechts die Berechnungen des gewählten Auftrags mit Breite, Tiefe, B- und T-Faktor">
   <br>
   <sub>Hauptansicht: Auftragsliste und Berechnungen des gewählten Auftrags</sub>
+</p>
+
+<p align="center">
+  <img src="docs/bilder/grubenfaktor.png" width="860" alt="Reiter Grubenfaktor eines Auftrags: Vertragsgrundlage TKNetz 9 - ab 2012 mit Normgrube, Schrittgröße und Faktorschritt, darunter die Tabelle mit Länge, Breite, Fläche, Rohfaktor, den Stufenspalten und dem Faktor je Grube sowie die Gesamtzeile">
+  <br>
+  <sub>Grubenfaktor-Rechner: Faktor je Grube nach Vertragsgrundlage, mit Stufenübersicht und Gesamtsumme</sub>
 </p>
 
 <table>
@@ -379,6 +396,16 @@ aktivierte Lizenz bleibt während einer Störung innerhalb der 7-Tage-Frist nutz
 Die Abmeldung für einen Umzug ist einmal innerhalb von 365 Tagen möglich. Das Datum der nächsten möglichen Abmeldung steht unter
 **Einstellungen → Lizenz**. Für einen dringenden Wechsel, etwa bei einem defekten Computer, wenden Sie sich an den
 [Support](#support).
+
+</details>
+
+<details>
+<summary><b>Wie berechnet der Grubenfaktor-Rechner den Faktor?</b></summary>
+
+Aus Länge × Breite ergibt sich die Fläche in m². Daraus folgt der Rohfaktor:
+*Rohfaktor = (Fläche − Normgrube) ÷ Schrittgröße × Faktorschritt + 1*. Der Faktor ist der Rohfaktor, aufgerundet auf die
+nächste Stufe (mindestens 1). Beispiel mit „TKNetz 9 - ab 2012“: 2 m × 2 m = 4 m², Rohfaktor 2,12, Faktor 2,2.
+Maße geben Sie in Metern ein; sie werden auf Millimeter gerundet, leere Felder zählen als 0.
 
 </details>
 
