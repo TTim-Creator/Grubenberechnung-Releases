@@ -17,7 +17,7 @@
   <a href="#support">Support</a>
 </p>
 
-> Version 2.0 befindet sich in der finalen Freigabe. Bis zur Veröffentlichung steht unter Releases die bisherige Version bereit.
+> Version 2.0 befindet sich in der finalen Freigabe. Die direkten Download-Links unten sind ab der Veröffentlichung von Version 2.0 aktiv; bis dahin steht unter Releases die bisherige Version bereit.
 
 Grubenberechnung ermittelt für jede Baugrube aus Breite und Tiefe den Breiten- und den Tiefenfaktor (B- und T-Faktor) und
 verwaltet Ihre Berechnungen übersichtlich nach Aufträgen. Ergebnisse geben Sie als PDF-Bericht, Excel-Datei oder CSV weiter.
@@ -44,19 +44,20 @@ Die Anwendung läuft unter Windows, macOS und Linux; Ihre Daten bleiben auf Ihre
 
 ## Download
 
-Die aktuelle Version finden Sie immer unter
-**[Releases → Latest](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest)**.
-Laden Sie dort im Abschnitt *Assets* die passende Datei für Ihr System herunter.
+Wählen Sie die passende Datei für Ihr System. Die Links laden immer die neueste veröffentlichte Version.
 
 | System | Datei | Hinweis |
 |---|---|---|
-| Windows 10 / 11, 64-Bit (Intel/AMD) | `Grubenberechnung_2.0.0_x64-setup.exe` | Installation ohne Administratorrechte |
-| Windows 10 / 11 auf ARM-Prozessoren | `Grubenberechnung_2.0.0_arm64-setup.exe` | Nur für Geräte mit ARM-Prozessor |
-| macOS 11 oder neuer (Apple Silicon und Intel) | `Grubenberechnung_2.0.0_universal.dmg` | Eine Datei für beide Prozessorarten |
-| Linux x86_64 (AppImage) | `Grubenberechnung_2.0.0_amd64.AppImage` | Ohne Installation lauffähig, mit automatischen Updates |
-| Linux x86_64 (Debian, Ubuntu) | `Grubenberechnung_2.0.0_amd64.deb` | Installation per `apt`, Updates manuell |
+| Windows 10 / 11, 64-Bit (Intel/AMD) | [Grubenberechnung_x64-setup.exe herunterladen](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest/download/Grubenberechnung_x64-setup.exe) | Installation ohne Administratorrechte |
+| Windows 10 / 11 auf ARM-Prozessoren | [Grubenberechnung_arm64-setup.exe herunterladen](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest/download/Grubenberechnung_arm64-setup.exe) | Nur für Geräte mit ARM-Prozessor |
+| macOS 11 oder neuer (Apple Silicon und Intel) | [Grubenberechnung_universal.dmg herunterladen](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest/download/Grubenberechnung_universal.dmg) | Eine Datei für beide Prozessorarten |
+| Linux x86_64 (AppImage) | [Grubenberechnung_amd64.AppImage herunterladen](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest/download/Grubenberechnung_amd64.AppImage) | Ohne Installation lauffähig, mit automatischen Updates |
+| Linux x86_64 (Debian, Ubuntu) | [Grubenberechnung_amd64.deb herunterladen](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest/download/Grubenberechnung_amd64.deb) | Installation per `apt`, Updates manuell |
 
-Die Versionsnummer im Dateinamen entspricht der jeweils aktuellen Version.
+Alternativ laden Sie die Dateien unter
+**[Releases → Latest](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases/latest)** herunter; dort liegen sie
+zusätzlich mit Versionsnummer im Dateinamen. Ältere Versionen finden Sie unter
+[Releases](https://github.com/TTim-Creator/Grubenberechnung-Releases/releases).
 
 <details>
 <summary>Weitere Dateien im Release und Prüfsummen</summary>
@@ -65,8 +66,8 @@ Die übrigen Dateien eines Releases (`.sig`, `.app.tar.gz`, `latest.json`, `late
 Update-Funktion; Sie müssen sie nicht herunterladen. Die Datei `SHA256SUMS` enthält die SHA-256-Prüfsummen aller Dateien.
 So prüfen Sie einen Download:
 
-- **Windows** (PowerShell): `Get-FileHash .\Grubenberechnung_2.0.0_x64-setup.exe -Algorithm SHA256`
-- **macOS** (Terminal): `shasum -a 256 Grubenberechnung_2.0.0_universal.dmg`
+- **Windows** (PowerShell): `Get-FileHash .\Grubenberechnung_x64-setup.exe -Algorithm SHA256`
+- **macOS** (Terminal): `shasum -a 256 Grubenberechnung_universal.dmg`
 - **Linux** (Terminal, im Download-Ordner mit `SHA256SUMS`): `sha256sum --ignore-missing -c SHA256SUMS`
 
 Der angezeigte Wert muss mit dem Eintrag in `SHA256SUMS` übereinstimmen.
@@ -161,7 +162,7 @@ Für alle Systeme gilt:
 
 ### Windows
 
-1. `Grubenberechnung_2.0.0_x64-setup.exe` (bzw. `…_arm64-setup.exe`) herunterladen und per Doppelklick starten.
+1. `Grubenberechnung_x64-setup.exe` (bzw. `…_arm64-setup.exe`) herunterladen und per Doppelklick starten.
 2. Den Anweisungen des Installationsprogramms folgen. Die Installation erfolgt für Ihr Benutzerkonto und benötigt keine
    Administratorrechte.
 3. Grubenberechnung über das Startmenü starten.
@@ -173,7 +174,7 @@ Für alle Systeme gilt:
 
 ### macOS
 
-1. `Grubenberechnung_2.0.0_universal.dmg` herunterladen und öffnen.
+1. `Grubenberechnung_universal.dmg` herunterladen und öffnen.
 2. **Grubenberechnung** in den Ordner **Programme** ziehen.
 3. Grubenberechnung aus dem Ordner *Programme* starten.
 
@@ -191,8 +192,8 @@ Für alle Systeme gilt:
 **AppImage** (ohne Installation, mit automatischen Updates):
 
 ```bash
-chmod +x Grubenberechnung_2.0.0_amd64.AppImage
-./Grubenberechnung_2.0.0_amd64.AppImage
+chmod +x Grubenberechnung_amd64.AppImage
+./Grubenberechnung_amd64.AppImage
 ```
 
 Legen Sie die Datei an einem dauerhaften Ort ab (z. B. in `~/Programme`), da Updates die Datei an derselben Stelle ersetzen.
@@ -200,7 +201,7 @@ Legen Sie die Datei an einem dauerhaften Ort ab (z. B. in `~/Programme`), da Upd
 **Debian-Paket** (Debian, Ubuntu und abgeleitete Distributionen):
 
 ```bash
-sudo apt install ./Grubenberechnung_2.0.0_amd64.deb
+sudo apt install ./Grubenberechnung_amd64.deb
 ```
 
 `apt` installiert dabei die benötigten Systembibliotheken mit. Grubenberechnung erscheint anschließend im Anwendungsmenü.
