@@ -286,6 +286,8 @@ Grubenberechnung prüft bei jedem Start, ob eine neue Version vorliegt. Ist das 
 
 ## Umstieg von Version 1.x
 
+- **Einmal selbst herunterladen:** Version 1.x aktualisiert sich nicht automatisch auf 2.0. Laden Sie Version 2.0 einmalig über die
+  [Download-Tabelle](#download) herunter; ab Version 2.0 erhalten Sie neue Versionen automatisch.
 - **Installation:** Installieren Sie Version 2.0 mit dem Installationsprogramm für Ihr System. Unter Windows kann dabei eine
   Bestätigung der Benutzerkontensteuerung erscheinen, wenn Version 1.x systemweit installiert wurde.
 - **Daten werden übernommen:** Beim ersten Start übernimmt Version 2.0 Ihre Aufträge, Berechnungen und Einstellungen automatisch.
