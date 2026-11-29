@@ -199,8 +199,12 @@ Für alle Systeme gilt:
 > nicht überprüft werden kann. So öffnen Sie sie:
 > - **macOS 11 bis 14:** Im Finder mit gedrückter Ctrl-Taste auf die App klicken (oder Rechtsklick), **Öffnen** wählen und im
 >   folgenden Dialog erneut **Öffnen** bestätigen.
-> - **macOS 15 und neuer:** Den Startversuch abbrechen, dann **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, im unteren
->   Bereich bei Grubenberechnung **Trotzdem öffnen** wählen und mit Passwort oder Touch ID bestätigen.
+> - **macOS 15 und neuer:** Die Meldung mit **Fertig** schließen. Dann **Systemeinstellungen → Datenschutz & Sicherheit** öffnen,
+>   ganz nach unten scrollen, bei Grubenberechnung **Dennoch öffnen** wählen und mit Passwort oder Touch ID bestätigen.
+>   Die Schaltfläche erscheint nur etwa eine Stunde lang nach dem Startversuch; danach die App einfach erneut starten.
+>
+> Starten Sie die App immer aus dem Ordner *Programme*, nicht direkt aus dem geöffneten DMG-Fenster – sonst funktionieren
+> die automatischen Updates nicht.
 >
 > Diese Bestätigung ist nur einmal erforderlich.
 
