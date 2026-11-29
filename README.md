@@ -17,8 +17,6 @@
   <a href="#support">Support</a>
 </p>
 
-> Version 2.0 befindet sich in der finalen Freigabe. Die direkten Download-Links unten sind ab der Veröffentlichung von Version 2.0 aktiv; bis dahin steht unter Releases die bisherige Version bereit.
-
 Grubenberechnung ermittelt für jede Baugrube aus Breite und Tiefe den Breiten- und den Tiefenfaktor (B- und T-Faktor) und
 verwaltet Ihre Berechnungen übersichtlich nach Aufträgen. Ergebnisse geben Sie als PDF-Bericht, Excel-Datei oder CSV weiter.
 Zusätzlich ermittelt der Grubenfaktor-Rechner je Auftrag aus Länge und Breite den Grubenfaktor nach Vertragsgrundlage.
