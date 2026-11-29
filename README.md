@@ -85,7 +85,8 @@ Der angezeigte Wert muss mit dem Eintrag in `SHA256SUMS` übereinstimmen.
 - Rechenergebnisse identisch zu Version 1.x, geprüft mit über 20 000 Vergleichsfällen
 
 **Grubenfaktor-Rechner** (zweiter Reiter je Auftrag)
-- Länge und Breite von bis zu sechs Gruben eingeben; Fläche, Rohfaktor und Grubenfaktor erscheinen sofort
+- Länge und Breite beliebig vieler Gruben eingeben (bis 200 je Auftrag): **Grube hinzufügen** ergänzt eine Zeile,
+  das Papierkorb-Symbol entfernt sie wieder; Fläche, Rohfaktor und Grubenfaktor erscheinen sofort
 - Vertragsgrundlage „TKNetz 9 - ab 2012“ (Normgrube 1,2 m², Schrittgröße 0,25 m², Faktorschritt 0,1) oder
   „Manuelle Eingabe“ mit eigenen Werten
 - Zuordnung jeder Grube zu ihrer Faktorstufe, Gesamtzeile je Stufe und Summe aller Faktoren; Gruben oberhalb der
