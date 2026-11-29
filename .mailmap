@@ -1,0 +1,4 @@
+# GitHub zeigt Contributor nach der E-Mail-Adresse. Diese Zeilen legen
+# KI-Adressen auf den Inhaber um, auch in Co-Authored-By-Zeilen alter Commits.
+TTim-Creator <timteufl1@gmail.com> <noreply@anthropic.com>
+TTim-Creator <timteufl1@gmail.com> <cursoragent@cursor.com>
